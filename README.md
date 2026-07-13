@@ -54,7 +54,7 @@ yarn global upgrade generator-jhipster-vuejs
 
 # Usage
 
-To use this blueprint, run 
+To use this blueprint, run
 
 ```bash
 jhipster --blueprints vuejs
